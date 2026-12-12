@@ -1,0 +1,32 @@
+{
+ "days": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+ "slots": ["09:00-10:00","10:00-11:00","11:00-12:00","12:00-13:00","14:00-15:00","15:00-16:00","16:00-17:00"],
+ "groups": {"CS-A": 38, "CS-B": 30},
+ "courses": [
+  {"id":"CS101","name":"Introduction to Programming","teacher":"T001","hours":4,"room_type":"Lab","group":"CS-A"},
+  {"id":"CS102","name":"Data Structures","teacher":"T002","hours":4,"room_type":"Lab","group":"CS-A"},
+  {"id":"CS201","name":"Algorithms","teacher":"T001","hours":4,"room_type":"Classroom","group":"CS-A"},
+  {"id":"CS202","name":"Database Management","teacher":"T003","hours":4,"room_type":"Lab","group":"CS-B"},
+  {"id":"CS301","name":"Machine Learning","teacher":"T004","hours":4,"room_type":"Lab","group":"CS-A"},
+  {"id":"CS302","name":"Deep Learning","teacher":"T004","hours":4,"room_type":"Lab","group":"CS-B"},
+  {"id":"MA101","name":"Calculus I","teacher":"T005","hours":3,"room_type":"Classroom","group":"CS-A"},
+  {"id":"MA201","name":"Linear Algebra","teacher":"T005","hours":3,"room_type":"Classroom","group":"CS-B"},
+  {"id":"AI301","name":"Artificial Intelligence","teacher":"T004","hours":4,"room_type":"Lab","group":"CS-A"},
+  {"id":"DS301","name":"Data Science Fundamentals","teacher":"T003","hours":4,"room_type":"Lab","group":"CS-B"}
+ ],
+ "teachers": [
+  {"id":"T001","name":"Dr. Smith","max_per_day":4,"unavailable":["Friday-16:00-17:00"],"preferred":["Monday-09:00-10:00","Wednesday-09:00-10:00"]},
+  {"id":"T002","name":"Prof. Johnson","max_per_day":4,"unavailable":["Monday-09:00-10:00","Wednesday-09:00-10:00"],"preferred":["Tuesday-10:00-11:00","Thursday-10:00-11:00"]},
+  {"id":"T003","name":"Dr. Williams","max_per_day":5,"unavailable":[],"preferred":[]},
+  {"id":"T004","name":"Prof. Brown","max_per_day":4,"unavailable":["Friday-14:00-15:00"],"preferred":["Monday-14:00-15:00"]},
+  {"id":"T005","name":"Dr. Davis","max_per_day":4,"unavailable":["Tuesday-14:00-15:00"],"preferred":["Tuesday-09:00-10:00"]}
+ ],
+ "rooms": [
+  {"id":"R001","name":"CS Lab 1","type":"Lab","capacity":40},
+  {"id":"R002","name":"CS Lab 2","type":"Lab","capacity":40},
+  {"id":"R003","name":"CS Classroom 1","type":"Classroom","capacity":60},
+  {"id":"R004","name":"CS Classroom 2","type":"Classroom","capacity":60},
+  {"id":"R005","name":"AI Lab","type":"Lab","capacity":30},
+  {"id":"R006","name":"Math Classroom","type":"Classroom","capacity":80}
+ ]
+}
